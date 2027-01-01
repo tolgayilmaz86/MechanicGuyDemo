@@ -1,219 +1,228 @@
-# MechanicGuy - A setup helper Overlay racing companion
+# MechanicsGuy
 
-An intelligent racing setup assistant that translates your driving experience into expert setup guidance. Based on how you feel the car behaves in different corners, MechanicGuy provides professional-level recommendations to help you fix understeer and oversteer issues through proper setup adjustments.
+**Tell it what the car does. It tells you what to change.**
 
-![MechanicGuy Interface](screenshots/main_window.png)
+MechanicsGuy is a free setup assistant for sim racers on Windows. It is an overlay next to your sim. You click where the car understeers or oversteers, and you get a ranked list of setup changes. You do not need telemetry or engineering knowledge.
 
-*Professional racing overlay with intelligent diagnostic matrix and prioritized setup recommendations*
+[![Latest release](https://img.shields.io/github/v/release/tolgayilmaz86/MechanicGuyDemo?style=for-the-badge&color=b00a0a)](../../releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/tolgayilmaz86/MechanicGuyDemo/total?style=for-the-badge&color=2b4d77)](../../releases)
+![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-2b4d77?style=for-the-badge)
 
-## What It Does
+### [⬇ Download MechanicsGuy](../../releases/latest)
 
-**MechanicGuy** helps you translate your driving experience into actionable setup changes. Based on your assessment of how the car feels in different corner phases and speeds, it provides prioritized setup recommendations to fix understeer and oversteer issues.
+One file. No installation. No account.
 
-Track your progress with checkboxes, get detailed hints for each setup item, and save/load sessions for later. Best of all, the recommendation database is fully configurable via JSON - tailor it to your needs and share with your team!
+<p align="center">
+  <img src="screenshots/demo.gif" width="450" alt="Demo: select oversteer at the corner exit, read the changes, and see the changed garage values">
+</p>
 
-## Key Features
+## Is this you?
 
-### Real-Time Overlay Interface
-- **Right-side screen positioning** for optimal visibility without blocking race action
-- **Always-on-top transparent window** that integrates seamlessly with your sim
-- **Minimizable overlay** - collapse when not needed, expand instantly when required
-- **Real-time transparency control** - adjust opacity on-the-fly for perfect visibility balance
-- **Formula 1 inspired styling** with authentic racing fonts and professional aesthetics
-- **Instant hotkey access** (`Double tap Alt` or `Ctrl+Shift+M`) for quick overlay toggling
-- **Multi-monitor support** - choose your preferred monitor for overlay placement
+- "The rear slides when I go on the throttle. Is that the springs, the anti-roll bar or the differential?"
+- "I changed five things, and now I do not know which one helped."
+- "I bought a setup, but it does not fit my driving."
 
-### Intelligent Diagnostic System
-- **6-Zone Analysis Matrix**: Diagnose handling across Entry/Apex/Exit phases and Low-Speed/Mid-Hi-Speed corners
-- **Driver-Feel Based Input**: You assess how the car behaves - simply select where you experience understeer (push) or oversteer (loose)
-- **No Telemetry Required**: Works purely on your driving experience and feel for the car's handling characteristics
-- **Context-Aware Recommendations**: Different solutions for mechanical vs. aerodynamic-dominated corners
+MechanicsGuy gives you a place to start, an order to follow, and a record of what you changed.
 
-### General Symptoms Diagnosis
-Beyond turn-phase diagnostics, track overall car behavior:
-- Braking Instability
-- Power Wheelspin
-- Straight-line Instability
-- Bumps & Kerbs Issues
-- Aero Bottoming
-- Tire Temperature Balance
-- Tire Overheating/Underheating
-- Downshift Oversteer
+## How it works
 
-### Expert Setup Guidance
-- **JSON-driven knowledge base** - easily expandable and customizable for your specific needs
-- **Prioritized Recommendations**: Get solutions ranked by effectiveness and ease of implementation
-- **Comprehensive Coverage**:
-  - Aerodynamics (front/rear wing angles, ride heights)
-  - Suspension (ARB settings, spring rates, dampers)
-  - Tires (pressures, camber, toe settings)
-  - Differential (preload, ramp angles, friction faces)
-  - Electronics (TC levels, ABS, brake bias)
-  - Mechanical (bushing stiffness)
-  - Geometry (ride height, toe, camber)
-- **Professional Hints**: Each recommendation includes expert insights on why it works and potential trade-offs
+### 1. Drive, and notice what the car does
 
-### Progress Tracking
-- **Completion Checkboxes**: Mark recommendations as done to track your progress
-- **Step Counter**: Track adjustment steps per recommendation (supports negative values for opposite direction changes)
-- **Persistent Settings**: Your preferences (hints, notes, steps visibility) are saved automatically
+Drive some laps. Notice where the problem is: at the entry, at the apex or at the exit, and in slow or fast corners.
 
-### Session Management
-- **Save Sessions**: Save your current diagnostic state and recommendation progress
-- **Load Sessions**: Restore previous sessions to continue where you left off
-- **Delete Sessions**: Manage your saved sessions with delete functionality
+### 2. Click what you feel
 
-### Customization
-- **JSON Configuration**: Customize the entire recommendation database
-- **Load Custom Guides**: Import your own `guide.json` files via the folder button
-- **Community Ready**: Share custom configurations with other racers
+Select understeer (**US**) or oversteer (**OS**) for the corner phase and the speed. Use **Snap** if the car changes from one to the other in the same corner.
 
-## Quick Start
+<img src="screenshots/turn_based_us_os_diagnosis.png" width="450" alt="Grid with corner phases and speeds. The selection is oversteer at the exit of slow corners">
 
-### Download & Run
+Is the problem not in one corner phase? The **General** tab has 10 more symptoms, for example braking instability, wheelspin, kerbs and tire temperatures.
 
-1. Download the latest release from [Releases](../../releases)
-2. Extract to any folder
-3. Run `MechanicGuy.exe`
-4. Overlay positions itself on the right of primary monitor
-5. Change the preferred monitor in the help/settings if needed
-6. Start racing!
+### 3. Read the ranked list
 
-### Usage
+Each change has a direction and a number. Start with the lowest number. Notes and hints tell you why a change helps and what to look out for.
 
-1. **During Practice/Race**: Notice handling issues (understeer/oversteer)
-2. **Select the Problem**: Click the appropriate phase (Entry/Apex/Exit) and turn type (Low/Mid-Hi-Speed)
-3. **Get Recommendations**: Review prioritized setup changes
-4. **Apply in Garage**: Make adjustments between sessions
-5. **Track Progress**: Check off completed changes
-6. **Test & Iterate**: Refine until handling improves
+<img src="screenshots/recommendations_view.png" width="450" alt="Ranked setup changes for the front and the rear with values from the garage">
 
-## Screenshots
+### 4. Change one or two items, and test again
 
-### Diagnostics
+Make the change in the garage and drive again. The list shows what you did. Save the session, and continue on another day.
 
-#### Turn-Based Understeer/Oversteer Diagnosis
-![Turn-Based Diagnosis](screenshots/turn_based_us_os_diagnosis.png)
-*Select where the car understeers or oversteers by turn phase and speed*
+## Works with iRacing
 
-#### General Instability Diagnosis
-![General Diagnosis](screenshots/general_instability_diagnosis.png)
-*Diagnose general symptoms like braking instability, wheelspin, and tire issues*
+Start iRacing, and MechanicsGuy connects without any configuration.
 
-### Recommendations
+- **Your real setup values** are next to each recommendation.
+- **Before and after:** change the rear spring, and you see `170 > 160 N/mm`.
+- **Automatic check marks** for items such as spring rate, wing angle, diff preload and brake bias. You set the mark for the other items.
+- **GT3 names from the garage,** such as *ARB blades* and *Bump rubber gap*. Items that GT3 cars do not have are replaced or hidden.
+- **Session names** from your car and track, for example *BMW M4 GT3 EVO - Nordschleife*.
 
-#### Recommendations View with Progress Tracking
-![Recommendations View](screenshots/recommendations_view.png)
-*Prioritized setup changes with completion checkboxes and step counters*
+**The app only reads.** It cannot change your setup, and it does not send your data to anyone. You can switch the link off in **OPTIONS**.
 
-#### Hints and Notes per Setup Setting
-![Hints and Notes](screenshots/hints_and_notes_per_setup_setting.png)
-*Detailed hints and notes for each recommendation*
+**Do you drive another sim?** The diagnosis and the recommendations work without a connection. Select the car class **Generic** to see all items of the guide.
 
-### Session Management
+## Features
 
-#### Save Session Feature
-![Save Session](screenshots/save_session_feature.png)
-*Save your current diagnostic state and progress*
+| | |
+| --- | --- |
+| **Ranked recommendations** | The built-in guide has 331 recommendations for 72 setup changes |
+| **Full car** | Springs, anti-roll bars, dampers, ride height, wing, differential, tires, camber, toe, brake bias, ABS and TC |
+| **Progress** | Check marks and step counters for each change |
+| **Sessions** | Save, load and delete sessions by name |
+| **Corner technique strip** | Nine reminder cards for the top of your screen, from braking point to corner exit |
+| **Made for an overlay** | Always on top, adjustable opacity, choice of monitor, follows the scale setting of Windows |
+| **Light** | It draws after you use it, and it waits while you drive |
+| **Your own guide** | Load a JSON file with the recommendations of your team |
 
-#### Load Session Feature
-![Load Session](screenshots/load_session_feature.png)
-*Load previously saved sessions*
+<img src="screenshots/corner_technique_strip.png" alt="Corner technique strip with nine cards">
 
-### Help
+## More screenshots
 
-#### Help Popup
-![Help Popup](screenshots/help_popup.png)
-*Built-in help and usage instructions*
+<details>
+<summary><b>Complete overlay</b></summary>
+<br>
+<img src="screenshots/main_window.png" width="450" alt="Complete overlay">
+</details>
 
-## Perfect For
+<details>
+<summary><b>Notes, hints and step counters</b></summary>
+<br>
+<img src="screenshots/hints_and_notes_per_setup_setting.png" width="450" alt="Recommendations with an open note, a hint and step counters">
+</details>
 
-- **Sim Racing Enthusiasts** who can feel car handling nuances and want to learn proper setup techniques
-- **League Racers** needing quick diagnostic guidance during practice based on their driving feedback
-- **Setup Beginners** wanting to learn how their driving sensations translate to setup changes
-- **Experienced Drivers** seeking a systematic approach to translate car feel into technical adjustments
+<details>
+<summary><b>General symptoms</b></summary>
+<br>
+<img src="screenshots/general_instability_diagnosis.png" width="450" alt="General tab with ten symptoms">
+</details>
 
-## Racing Science
+<details>
+<summary><b>Options</b></summary>
+<br>
+<img src="screenshots/options_popup.png" width="325" alt="Options for notes, steps, hints, game link, car class and setup guide">
+</details>
 
-Built on decades of motorsport engineering knowledge, covering:
-- **Mechanical vs. Aerodynamic** grip scenarios
-- **Load transfer dynamics** across different corner types
-- **Tire contact patch optimization** under various conditions
-- **Electronic system integration** for modern race cars
+<details>
+<summary><b>Save and load sessions</b></summary>
+<br>
+<img src="screenshots/save_session_feature.png" width="350" alt="Save a session with a suggested name">
+<br><br>
+<img src="screenshots/load_session_feature.png" width="400" alt="List of saved sessions">
+</details>
 
-## Racing Tips
+<details>
+<summary><b>Built-in help</b></summary>
+<br>
+<img src="screenshots/help_popup.png" width="440" alt="Help popup">
+</details>
 
-- **Focus on one issue at a time** - Don't select multiple problems simultaneously
-- **Make incremental changes** - Apply 1-2 suggestions, test, then adjust
-- **Test thoroughly** - Run multiple laps to confirm improvements
-- **Track conditions matter** - Weather and temperature affect setup effectiveness
-- **Document your setups** - Use the session save feature to keep notes
-- **Compare lap times** - Use telemetry to verify improvements objectively
+_The pictures show version 0.12.0 with example values._
+
+## Quick start
+
+1. Download the file from the [latest release](../../releases/latest). If it is a ZIP file, extract it.
+2. Start `MechanicsGuy.exe`. The overlay opens at the right side of your main monitor.
+3. Set your sim to borderless or windowed mode. Windows cannot show an overlay on top of exclusive fullscreen.
+4. Press `Ctrl+Shift+M` to collapse or expand the overlay while you drive.
+
+To use another monitor, click the **?** button and select it there.
+
+> Windows SmartScreen can show a warning, because the app does not have a code signature. Click **More info** and then **Run anyway** if you downloaded the app from this page.
+
+## Tips for better results
+
+- Work on one problem at a time.
+- Change one or two items, and then drive some laps.
+- Compare lap times and your feeling. Keep only the changes that help.
+- The arrow shows the effect, not the number. On some cars, a higher anti-roll bar or TC number has the opposite effect. Check the manual of your car.
+
+## Make your own guide
+
+The recommendations come from a JSON file, so you can write your own and share it with your team. Click **OPTIONS**, and then **Load JSON file...**. **Use built-in** restores the original guide.
+
+<details>
+<summary><b>Small example that works</b></summary>
+
+```json
+{
+  "version": "1.0",
+  "title": "My team guide",
+  "troubleshooting": {
+    "issues": {
+      "oversteer": { "desc": "The rear slides." }
+    },
+    "recommendations": [
+      { "issue": "oversteer", "phase": "exit", "speed": "low", "setupchangeid": "rear_spring_softer", "priority": 1 }
+    ]
+  },
+  "recommendationDefinitions": {
+    "rear_spring_softer": {
+      "section": "rear",
+      "item": "Spring Rate",
+      "change": "- (softer)",
+      "note": "Change one step at a time.",
+      "hint": "A softer rear spring gives more traction at the exit."
+    }
+  }
+}
+```
+
+</details>
 
 ## Troubleshooting
 
-### Application Won't Start
-- Update graphics drivers (especially OpenGL)
-- Install [Visual C++ Redistributable](https://aka.ms/vs/17/release/vc_redist.x64.exe)
-- Run as administrator
+<details>
+<summary><b>I cannot see the overlay</b></summary>
 
-### Overlay Not Visible
-- Press `Ctrl+Shift+M` to toggle visibility
-- Check if overlay is minimized to collapsed state
-- Adjust transparency slider (might be fully transparent)
-- Verify window isn't off-screen (multi-monitor setup)
+- Press `Ctrl+Shift+M`. The overlay can be collapsed to a small button.
+- Set your sim to borderless or windowed mode.
+- Look at your other monitors.
 
-### Fonts Not Loading
-- Ensure `assets/fonts/` directory exists alongside `.exe`
-- Verify font files are not corrupted
+</details>
 
-### Performance Issues
-- Close other overlays (Discord, MSI Afterburner, etc.)
-- Update GPU drivers
-- Reduce overlay opacity (less rendering overhead)
+<details>
+<summary><b>The game link shows no game</b></summary>
 
-### Hotkey Not Working
-- Check if another app is using `Ctrl+Shift+M`
-- Run as administrator (global hotkeys require elevation)
-- Use alternative: Double-tap `Alt` key
+- Join a session. The iRacing menu alone gives no data.
+- Open **OPTIONS** and make sure that **Game link** is on.
+- Check the file `Documents\iRacing\app.ini`. `irsdkEnableMem` must be `1`. For the setup values, `irsdkLogSetup` must also be `1`.
 
-## JSON Configuration System
+</details>
 
-MechanicGuy uses a flexible JSON-based configuration system that allows you to customize and expand the setup recommendations database.
+<details>
+<summary><b>The hotkey does not work</b></summary>
 
-### How It Works
-- **External File Priority**: The executable automatically looks for `guide.json` in the same directory
-- **Fallback System**: If `guide.json` is not found, uses embedded default recommendations
-- **Hot-Swappable**: Modify the JSON file and restart to see your changes
-- **Community Ready**: Easy to share custom configurations with other racers
-- **Load Custom Guide**: Use the folder button in the recommendations header to load any JSON guide file
+- Another app can use `Ctrl+Shift+M`.
+- Click the overlay, and then press `Alt` two times quickly.
 
-### Customization Options
-- **Add New Scenarios**: Create recommendations for specific car types or racing series
-- **Modify Priorities**: Reorder recommendations based on your experience
-- **Custom Hints**: Add detailed explanations tailored to your racing style
-- **Team Databases**: Share optimized configurations within your racing team
+</details>
 
-## Support the Project
+<details>
+<summary><b>The app does not start</b></summary>
 
-If MechanicGuy helps improve your racing, consider supporting its development:
+- Read the message. It shows the reason.
+- Update your graphics driver.
+- Look at the log file in `%LOCALAPPDATA%\MechanicsGuy\logs`.
+
+</details>
+
+## What comes next
+
+- Game link for more sims
+- Recommendations for a specific car and track
+- Setup history with lap times
+
+Do you have an idea, or did you find a problem? [Open an issue](../../issues). Tell us the car, the track and what the car did.
+
+## Support the project
+
+MechanicsGuy is free. If it helps you find time, you can buy me a coffee.
 
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-support%20development-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/tlgylmz)
 
-Your support helps fund continued development, new features, and community resources!
-
-## Future Plans
-
-- Accompany with the setup adjustment pages seen on games
-- Add guide for more issues (snap oversteer, US to OS, etc.)
-- Getting current setup values from connected simulators
-- Telemetry integration for automatic problem detection
-- Car/Track specific recommendations
-- Integration with popular sim racing platforms
-- Support for more racing sims
+You can also star this repository and show it to your league. That helps other drivers find it.
 
 ---
 
-**Built with love for the sim racing community**
-
-*Professional race engineering knowledge, accessible to every driver.*
+_MechanicsGuy is an independent project. It has no connection to iRacing or to a car manufacturer. All names belong to their owners._
