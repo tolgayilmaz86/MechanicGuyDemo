@@ -4,17 +4,24 @@
 
 MechanicsGuy is a free setup assistant for sim racers on Windows. It is an overlay next to your sim. You click where the car understeers or oversteers, and you get a ranked list of setup changes. You do not need telemetry or engineering knowledge.
 
-[![Latest release](https://img.shields.io/github/v/release/tolgayilmaz86/MechanicGuyDemo?style=for-the-badge&color=b00a0a)](../../releases/latest)
+[![Version 0.12.0](https://img.shields.io/badge/version-0.12.0-b00a0a?style=for-the-badge)](../../releases/tag/v0.12.0)
 [![Downloads](https://img.shields.io/github/downloads/tolgayilmaz86/MechanicGuyDemo/total?style=for-the-badge&color=2b4d77)](../../releases)
 ![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-2b4d77?style=for-the-badge)
 
-### [⬇ Download MechanicsGuy](../../releases/latest)
+### [⬇ Download MechanicsGuy 0.12.0](../../releases/tag/v0.12.0)
 
 One file. No installation. No account.
 
 <p align="center">
   <img src="screenshots/demo.gif" width="450" alt="Demo: select oversteer at the corner exit, read the changes, and see the changed garage values">
 </p>
+
+## New in version 0.12
+
+- **iRacing link:** your real setup values are next to each recommendation, and the app marks some changes as done.
+- **Car classes:** GT3 uses the item names of the iRacing garage.
+- **Suggested session names** from your car and track.
+- **OPTIONS** button for the display options, the game link, the car class and your own guide.
 
 ## Is this you?
 
@@ -121,7 +128,7 @@ _The pictures show version 0.12.0 with example values._
 
 ## Quick start
 
-1. Download the file from the [latest release](../../releases/latest). If it is a ZIP file, extract it.
+1. Download `MechanicsGuy.zip` from [version 0.12.0](../../releases/tag/v0.12.0) and extract it.
 2. Start `MechanicsGuy.exe`. The overlay opens at the right side of your main monitor.
 3. Set your sim to borderless or windowed mode. Windows cannot show an overlay on top of exclusive fullscreen.
 4. Press `Ctrl+Shift+M` to collapse or expand the overlay while you drive.
