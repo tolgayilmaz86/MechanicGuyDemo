@@ -4,17 +4,24 @@
 
 MechanicsGuy is a free setup assistant for sim racers on Windows. It is an overlay next to your sim. You click where the car understeers or oversteers, and you get a ranked list of setup changes. You do not need telemetry or engineering knowledge.
 
-[![Version 0.12.1](https://img.shields.io/badge/version-0.12.1-b00a0a?style=for-the-badge)](../../releases/tag/v0.12.1)
+[![Version 0.13.0](https://img.shields.io/badge/version-0.13.0-b00a0a?style=for-the-badge)](../../releases/tag/v0.13.0)
 [![Downloads](https://img.shields.io/github/downloads/tolgayilmaz86/MechanicGuyDemo/total?style=for-the-badge&color=2b4d77)](../../releases)
 ![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-2b4d77?style=for-the-badge)
 
-### [⬇ Download MechanicsGuy 0.12.1](../../releases/tag/v0.12.1)
+### [⬇ Download MechanicsGuy 0.13.0](../../releases/tag/v0.13.0)
 
 One file. No installation. No account.
 
 <p align="center">
   <img src="screenshots/demo.gif" width="450" alt="Demo: select oversteer at the corner exit, read the changes, and see the changed garage values">
 </p>
+
+## New in version 0.13
+
+- **Conditional changes:** a short text below the change tells you when to use it.
+- **Conflicting changes:** if two symptoms need opposite changes, the app shows both directions and the symptom for each.
+- **Combined test:** for one pair of symptoms, the app gives you steps to do together.
+- **More recommendations:** the built-in guide has 208 in place of 173.
 
 ## New in version 0.12
 
@@ -73,7 +80,7 @@ Start iRacing, and MechanicsGuy connects without any configuration.
 
 | | |
 | --- | --- |
-| **Ranked recommendations** | The built-in guide has 173 recommendations for 65 setup changes. [Read the guide](SETUP_GUIDE.md) |
+| **Ranked recommendations** | The built-in guide has 208 recommendations for 66 setup changes. [Read the guide](SETUP_GUIDE.md) |
 | **Full car** | Springs, anti-roll bars, dampers, ride height, wing, differential, tires, camber, toe, brake bias, ABS and TC |
 | **Progress** | Check marks and step counters for each change |
 | **Sessions** | Save, load and delete sessions by name |
@@ -128,7 +135,7 @@ _The pictures show version 0.12.1 with example values._
 
 ## Quick start
 
-1. Download `MechanicsGuy.zip` from [version 0.12.1](../../releases/tag/v0.12.1) and extract it.
+1. Download `MechanicsGuy.zip` from [version 0.13.0](../../releases/tag/v0.13.0) and extract it.
 2. Start `MechanicsGuy.exe`. The overlay opens at the right side of your main monitor.
 3. Set your sim to borderless or windowed mode. Windows cannot show an overlay on top of exclusive fullscreen.
 4. Press `Ctrl+Shift+M` to collapse or expand the overlay while you drive.
