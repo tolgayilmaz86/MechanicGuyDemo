@@ -4,11 +4,11 @@
 
 MechanicsGuy is a free setup assistant for sim racers on Windows. It is an overlay next to your sim. You click where the car understeers or oversteers, and you get a ranked list of setup changes. You do not need telemetry or engineering knowledge.
 
-[![Version 0.12.0](https://img.shields.io/badge/version-0.12.0-b00a0a?style=for-the-badge)](../../releases/tag/v0.12.0)
+[![Version 0.12.1](https://img.shields.io/badge/version-0.12.1-b00a0a?style=for-the-badge)](../../releases/tag/v0.12.1)
 [![Downloads](https://img.shields.io/github/downloads/tolgayilmaz86/MechanicGuyDemo/total?style=for-the-badge&color=2b4d77)](../../releases)
 ![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-2b4d77?style=for-the-badge)
 
-### [⬇ Download MechanicsGuy 0.12.0](../../releases/tag/v0.12.0)
+### [⬇ Download MechanicsGuy 0.12.1](../../releases/tag/v0.12.1)
 
 One file. No installation. No account.
 
@@ -62,7 +62,7 @@ Start iRacing, and MechanicsGuy connects without any configuration.
 - **Your real setup values** are next to each recommendation.
 - **Before and after:** change the rear spring, and you see `170 > 160 N/mm`.
 - **Automatic check marks** for items such as spring rate, wing angle, diff preload and brake bias. You set the mark for the other items.
-- **GT3 names from the garage,** such as *ARB blades* and *Bump rubber gap*. Items that GT3 cars do not have are replaced or hidden.
+- **GT3 names from the garage,** such as *ARB blades* and *Bump rubber gap*. The app hides items that GT3 cars do not have.
 - **Session names** from your car and track, for example *BMW M4 GT3 EVO - Nordschleife*.
 
 **The app only reads.** It cannot change your setup, and it does not send your data to anyone. You can switch the link off in **OPTIONS**.
@@ -73,7 +73,7 @@ Start iRacing, and MechanicsGuy connects without any configuration.
 
 | | |
 | --- | --- |
-| **Ranked recommendations** | The built-in guide has 331 recommendations for 72 setup changes |
+| **Ranked recommendations** | The built-in guide has 173 recommendations for 65 setup changes. [Read the guide](SETUP_GUIDE.md) |
 | **Full car** | Springs, anti-roll bars, dampers, ride height, wing, differential, tires, camber, toe, brake bias, ABS and TC |
 | **Progress** | Check marks and step counters for each change |
 | **Sessions** | Save, load and delete sessions by name |
@@ -124,11 +124,11 @@ Start iRacing, and MechanicsGuy connects without any configuration.
 <img src="screenshots/help_popup.png" width="440" alt="Help popup">
 </details>
 
-_The pictures show version 0.12.0 with example values._
+_The pictures show version 0.12.1 with example values._
 
 ## Quick start
 
-1. Download `MechanicsGuy.zip` from [version 0.12.0](../../releases/tag/v0.12.0) and extract it.
+1. Download `MechanicsGuy.zip` from [version 0.12.1](../../releases/tag/v0.12.1) and extract it.
 2. Start `MechanicsGuy.exe`. The overlay opens at the right side of your main monitor.
 3. Set your sim to borderless or windowed mode. Windows cannot show an overlay on top of exclusive fullscreen.
 4. Press `Ctrl+Shift+M` to collapse or expand the overlay while you drive.
@@ -147,6 +147,8 @@ To use another monitor, click the **?** button and select it there.
 ## Make your own guide
 
 The recommendations come from a JSON file, so you can write your own and share it with your team. Click **OPTIONS**, and then **Load JSON file...**. **Use built-in** restores the original guide.
+
+To start from the built-in guide, download [`guide.json`](guide.json) and give your copy a different name. Do not put a file with the name `guide.json` next to the app, because the app then uses it in place of the built-in guide, also after an update.
 
 <details>
 <summary><b>Small example that works</b></summary>
